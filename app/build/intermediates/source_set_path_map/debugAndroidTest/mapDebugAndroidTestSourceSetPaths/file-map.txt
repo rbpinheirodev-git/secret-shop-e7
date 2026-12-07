@@ -1,0 +1,5 @@
+com.secretshopcat.test.app-androidTest-0 C:\Users\Laboro\Desktop\SecretShopCat\app\build\generated\res\resValues\androidTest\debug
+com.secretshopcat.test.app-updated_navigation_xml-1 C:\Users\Laboro\Desktop\SecretShopCat\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.secretshopcat.test.app-mergeDebugAndroidTestResources-2 C:\Users\Laboro\Desktop\SecretShopCat\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.secretshopcat.test.app-mergeDebugAndroidTestResources-3 C:\Users\Laboro\Desktop\SecretShopCat\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.secretshopcat.test.app-debugAndroidTest-4 C:\Users\Laboro\Desktop\SecretShopCat\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

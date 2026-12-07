@@ -1,0 +1,45 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.secretshopcat.app-mergeDebugResources-3:/values/values.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Laboro\\.gradle\\caches\\8.13\\transforms\\cc8090cab40c75b7410283ce661d39ca\\transformed\\opencv-4.10.0\\res\\values\\values.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "9",
+                        "endColumns": "24",
+                        "endOffsets": "361"
+                    },
+                    "to": {
+                        "startLines": "3",
+                        "startColumns": "4",
+                        "startOffsets": "219",
+                        "endLines": "10",
+                        "endColumns": "24",
+                        "endOffsets": "525"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Laboro\\Desktop\\SecretShopCat\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endColumns": "163",
+                        "endOffsets": "175"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "163",
+                        "endOffsets": "214"
+                    }
+                }
+            ]
+        }
+    ]
+}

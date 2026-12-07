@@ -1,0 +1,9 @@
+com.secretshopcat.app-opencv-4.10.0-0 C:\Users\Laboro\.gradle\caches\8.13\transforms\cc8090cab40c75b7410283ce661d39ca\transformed\opencv-4.10.0\res
+com.secretshopcat.app-pngs-1 C:\Users\Laboro\Desktop\SecretShopCat\app\build\generated\res\pngs\debug
+com.secretshopcat.app-resValues-2 C:\Users\Laboro\Desktop\SecretShopCat\app\build\generated\res\resValues\debug
+com.secretshopcat.app-updated_navigation_xml-3 C:\Users\Laboro\Desktop\SecretShopCat\app\build\generated\updated_navigation_xml\debug
+com.secretshopcat.app-packageDebugResources-4 C:\Users\Laboro\Desktop\SecretShopCat\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.secretshopcat.app-packageDebugResources-5 C:\Users\Laboro\Desktop\SecretShopCat\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.secretshopcat.app-debug-6 C:\Users\Laboro\Desktop\SecretShopCat\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.secretshopcat.app-debug-7 C:\Users\Laboro\Desktop\SecretShopCat\app\src\debug\res
+com.secretshopcat.app-main-8 C:\Users\Laboro\Desktop\SecretShopCat\app\src\main\res

@@ -1,0 +1,8 @@
+R_DEF: Internal format may change without notice
+local
+drawable cat
+drawable cat_a
+drawable cat_b
+mipmap ic_launcher
+string accessibility_description
+xml accessibility_config

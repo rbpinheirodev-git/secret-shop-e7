@@ -1,0 +1,13 @@
+com.secretshopcat
+attr camera_id
+attr show_fps
+drawable cat
+drawable cat_a
+drawable cat_b
+id any
+id back
+id front
+mipmap ic_launcher
+string accessibility_description
+styleable CameraBridgeViewBase camera_id show_fps
+xml accessibility_config

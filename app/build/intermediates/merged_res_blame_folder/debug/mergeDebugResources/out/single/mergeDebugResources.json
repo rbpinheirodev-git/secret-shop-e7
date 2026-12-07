@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.secretshopcat.app-debug-5:/drawable-nodpi_cat_b.png.flat",
+        "source": "com.secretshopcat.app-main-7:/drawable-nodpi/cat_b.png"
+    },
+    {
+        "merged": "com.secretshopcat.app-debug-5:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.secretshopcat.app-main-7:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.secretshopcat.app-debug-5:/drawable-nodpi_cat_a.png.flat",
+        "source": "com.secretshopcat.app-main-7:/drawable-nodpi/cat_a.png"
+    },
+    {
+        "merged": "com.secretshopcat.app-debug-5:/xml_accessibility_config.xml.flat",
+        "source": "com.secretshopcat.app-main-7:/xml/accessibility_config.xml"
+    },
+    {
+        "merged": "com.secretshopcat.app-debug-5:/drawable-nodpi_cat.png.flat",
+        "source": "com.secretshopcat.app-main-7:/drawable-nodpi/cat.png"
+    }
+]

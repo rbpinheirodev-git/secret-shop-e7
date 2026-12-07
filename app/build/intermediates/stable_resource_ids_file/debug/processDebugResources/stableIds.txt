@@ -1,0 +1,12 @@
+com.secretshopcat:xml/accessibility_config = 0x7f070000
+com.secretshopcat:drawable/cat = 0x7f020000
+com.secretshopcat:styleable/CameraBridgeViewBase = 0x7f060000
+com.secretshopcat:string/accessibility_description = 0x7f050000
+com.secretshopcat:id/back = 0x7f030001
+com.secretshopcat:drawable/cat_b = 0x7f020002
+com.secretshopcat:drawable/cat_a = 0x7f020001
+com.secretshopcat:mipmap/ic_launcher = 0x7f040000
+com.secretshopcat:id/front = 0x7f030002
+com.secretshopcat:attr/show_fps = 0x7f010001
+com.secretshopcat:id/any = 0x7f030000
+com.secretshopcat:attr/camera_id = 0x7f010000
